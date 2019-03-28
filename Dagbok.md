@@ -1,0 +1,9 @@
+Welcome to the slutprojektvt19webbserver wiki!
+
+## 28/3 - 2019
+### Vad har du gjort?
+Jag har forkat, laddat ner och börjat utveckla en idé på vad jag ska göra samt gjort en databas.
+### Vilka problem stötte du på?
+Att komma på vad exakt  jag skulle göra och börja programmera någonting.
+### Vad ska du göra nästa gång?
+Göra mappstrukturen och få en bättre bild på vad jag ska göra samt börja utveckla en hemsida.
