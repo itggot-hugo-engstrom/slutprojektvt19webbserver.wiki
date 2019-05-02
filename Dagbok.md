@@ -23,3 +23,19 @@ Fixade registreringssidan och försökte få in nya users i databasen.
 Att fixa registreringen så att den faktiskt får in användarna i databasen.
 ### Vad ska du göra nästa gång?
 Fixa registreringen så den funkar och sedan fixa bättre loginsystem. sedan utveckla själva sidan.
+
+## 26/4 - 2019
+### Vad har du gjort?
+Lyckades få registrering att fungera samt login-systemet
+### Vilka problem stötte du på?
+Att login-systemet inte fungerade och när man försökte registrera med en redan existerande email.
+### Vad ska du göra nästa gång?
+Fixa "logga ut"-knappen och börja göra själva forum-delen av hemsidan.
+
+## 2/5 - 2019
+### Vad har du gjort?
+Fixade logga ut knappen.
+### Vilka problem stötte du på?
+Att jag inte kom på hur jag skulle börja kunna göra inlägg på hemsidan.
+### Vad ska du göra nästa gång?
+Fixa så man kan göra inlägg och skriva saker på sidan.
